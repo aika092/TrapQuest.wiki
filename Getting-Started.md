@@ -77,6 +77,8 @@ Here are some other things you might see instead and the issues that usually cau
     * This usually means that you have resized the window while the game was on a menu screen.  This can also occasionally happen if the window is left untouched and inactive for ages and then you return to it, because the window is sort-of 'resized' as Windows reloads it into active memory.
 * Inform failed to package up the compiled source because of missing images.
     * You tried to 'Release' the game rather than just compile ('Play').
+* Complains about extensions being made for 'glulx only'
+    * You didn't go to the settings tab and change the compiler to glulx
 * Compiler finishes instantly with a compile error saying that Extension files are missing.
     * You didn't successfully make the correct symbolic link. 
 * Compiler finishes within 1 or 2 minutes with a compile error
