@@ -6,7 +6,7 @@ That out of the way, let me explain what this repository is for.
 
 With this repository, you will be able to:
 
-* Read pretty much all the code, so if you so choose you could:
+* Read pretty much all of the code, so if you so choose you could:
     * help update the wiki accurately
     * help hunt down bugs or try to identify engine inefficiencies
 * Compile the both Trap Quest and Diaper Quest on your PC for testing in the Inform 7 IDE
@@ -23,6 +23,9 @@ You will **not** be able to:
 * Play a version of the game with any images (all the images cannot be found in this repository, and the graphics window code is removed)
 * Package up and release the game into a gblorb file (for the same reason - all the images are missing)
 * Access or read any of the patron-only epilogues
+
+You are **not** allowed to:
+
 * Create your own mod that you can publish and/or sell
 
 So, still interested? If you have not yet installed the development environment, please go to [Getting Started](https://github.com/aika092/TrapQuest/wiki/Getting-Started).
