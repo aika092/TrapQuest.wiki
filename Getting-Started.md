@@ -16,21 +16,21 @@ The new version is available at https://desktop.github.com; I've not used it pro
 
 It is recommended to clone to `C:\Users\[user]\Documents\Inform\Projects\`
 
-WARNING when you do this, GitHub Desktop will download all the project files.  This can take a few minutes depending on your internet connection.  
+WARNING if it is not obvious, when you do this, GitHub Desktop will download all the project files to your machine.  Consider how confidential your user's Documents space is and also your nation's laws on not-heterosexual and/or niche erotica and so on before you go through with this.
 
 ### Old Version of GitHub Desktop
 
-In GitHub Desktop, click the "+" in the top left, and then go to "Clone". Click on "TrapQuest". A button appears below saying "Clone Source", click on it. Browse to the directory above and confirm.
+In GitHub Desktop after logging in, click the "+" in the top left, and then go to "Clone". Click on "TrapQuest". A button appears below saying "Clone Source", click on it. Browse to the directory above and confirm.
 
 ### New Version of GitHub Desktop
 
-TODO
+In GitHub Desktop after logging in, click on `Clone a repository` (the rightmost of the three buttons).  Click on the `URL` tab.  Enter `aika092/TrapQuest` in the top box.  Click `choose` next to the local path box and browse to the location you are cloning to and click `Select Folder` (remember it's recommended to use `C:\Users\[user]\Documents\Inform\Projects\`).  Click the blue `Clone` button.
 
 ## Creating the Symbolic Link
 
-Inform 7.exe is really clever and only checks two hardcoded directories for Extensions.  One is the default in-built extensions and these are kept in the program files directory.  The one for third party directories is `C:\Users\[user]\Documents\Inform\Extensions\` and this is where we'll need to make sure that the Inform 7 program can find all our files.  To do this we create a _symbolic link_ from that directory to where the extensions are actually kept, inside the repository.  So, delete the empty Extensions folder in `C:\Users\[user]\Documents\Inform\`, open up a command prompt in that directory and use the command below, substituting [user] for your username.  **NB I've kept the document location that I ran the command from.**
+Inform 7.exe is really clever and only checks two hardcoded directories for Extensions.  One is the default in-built extensions and these are kept in the program files directory.  The one for third party directories is `C:\Users\[user]\Documents\Inform\Extensions\` and this is where we'll need to make sure that the Inform 7 program can find all our files.  To do this we create a _symbolic link_ from that directory to where the extensions are actually kept, inside the repository.  So, delete the empty Extensions folder in `C:\Users\[user]\Documents\Inform\`, open up a command prompt in that directory and use the command below, substituting [user] for your username.  **NB I've kept the document location that I ran the command from; remove everything up to and including the `>` if you're trying to copy+paste the command.  And remember to substitute in your username.**
 
-`C:\Users\[user]\Documents\Inform>mklink /D Extensions "C:\Users\[user]\Documents\Inform\Projects\TrapQuestTrap Quest.inform\Inform\Extensions"`
+`C:\Users\[user]\Documents\Inform>mklink /D Extensions "C:\Users\[user]\Documents\Inform\Projects\TrapQuest\Trap Quest.inform\Inform\Extensions"`
 
 **Selkie notes:**
 
