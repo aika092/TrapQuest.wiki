@@ -1,6 +1,6 @@
 Welcome to the Trap Quest Repository wiki!
 
-Firstly let me straight away make clear that **any changes or content that you submit to this repository to be added to the game, you are giving me as a gift**, so I will own it (i.e. I will continue to be allowed to compile the Trap Quest code, and distribute and fund Trap Quest itself without permission from you or anyone else).
+Firstly let me straight away make clear that **any changes or content that you submit to this repository to be added to the game, you are giving me as a gift**, so I will own it (i.e. I will continue to be allowed to compile the Trap Quest code, and distribute and fund Trap Quest itself without needing permission from you).
 
 That out of the way, let me explain what this repository is for.
 
