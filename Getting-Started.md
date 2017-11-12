@@ -98,4 +98,5 @@ TODO
 
 * Make sure you're in your master branch.
 * Click `Branch` (at the top) > `Merge into current branch...` > `upstream/master`
-* Click the blue `Merge into **master**` button.
+    * If you just cloned your fork really recently, it might not have `upstream/master` here yet because it only syncs periodically.  Check back soon.
+* Click the blue `Merge into master` button.
