@@ -29,6 +29,20 @@ You can change the second line to `decide on 1.` to enable diaper quest.
 
 When compiling to test I strongly recommend ticking the 'Make random outcomes predictable' option in the settings tab.  This allows you to meaningfully use the 'Replay' button next to the 'Go!' button which re-enters all the same commands you did last time (not including hyperlink clicks, doesn't work with hyperlinks).  Make sure you only use this with Quick Start and not when you change any settings, because otherwise it won't have the same behaviour each time (since the starting state with the settings file will be different!)
 
+# Make a new branch!!!
+
+Instead of always working into your `master` branch, it is a good idea to make a new branch for each project you're working on.  This really helps you make sure that your `master` branch always compiles and works properly and also helps you work on more than one idea at a time.
+
+## Old GitHub Desktop
+
+TODO
+
+## New GitHub Desktop
+
+Click on `Branch` at the top and then `New branch...`
+
+Then go and read about `pull requests` to learn about how to merge that back into your master branch.
+
 # Making Changes and Compiling
 
 You need to make sure you are working into your `Documents\Inform\...` directory.  If you work into a different copy of the code, including whatever is saved within your `GitHub\...` directory, Inform7.exe will not be looking at your new files and so your changes will not be compiled.
