@@ -24,8 +24,6 @@ You will **not** be able to:
 * Package up and release the game into a gblorb file (for the same reason - all the images are missing)
 * Access or read any of the patron-only epilogues
 
-You are **not** allowed to:
-
-* Create your own mod that you can publish and/or sell
+Unless I have explicitly granted permission to you to do so, you do **not** have the right to use this source code to create and publish mods for the game.
 
 So, still interested? If you have not yet installed the development environment, please go to [Getting Started](https://github.com/aika092/TrapQuest/wiki/Getting-Started).
