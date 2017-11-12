@@ -12,6 +12,10 @@ http://inform7.com/download/content/6G60/I7_6G60_Windows.exe
 
 The new version is available at https://desktop.github.com; I've not used it properly myself as I prefer the old version.
 
+## Forking the Repository
+
+You don't have permission to make changes to my version of the repository so you need to make your own "fork".  On the top right of every page of this GitHub repo there is a `fork` button next to `Watch` and `Star`.  Click on that.
+
 ## Cloning the Repository
 
 It is recommended to clone to `C:\Users\[user]\Documents\Inform\Projects\`
@@ -24,7 +28,7 @@ In GitHub Desktop after logging in, click the "+" in the top left, and then go t
 
 ### New Version of GitHub Desktop
 
-In GitHub Desktop after logging in, click on `Clone a repository` (the rightmost of the three buttons).  Click on the `URL` tab.  Enter `aika092/TrapQuest` in the top box.  Click `choose` next to the local path box and browse to the location you are cloning to and click `Select Folder` (remember it's recommended to use `C:\Users\[user]\Documents\Inform\Projects\`).  Click the blue `Clone` button.
+In GitHub Desktop after logging in, click on `Clone a repository` (the rightmost of the three buttons).  Click on the `URL` tab.  Enter `[your-username]/TrapQuest` in the top box.  Obviously substitute `[your-username]` for your GitHub username.  Click `choose` next to the local path box and browse to the location you are cloning to and click `Select Folder` (remember it's recommended to use `C:\Users\[user]\Documents\Inform\Projects\`).  Click the blue `Clone` button.
 
 ## Creating the Symbolic Link
 
