@@ -6,7 +6,7 @@ Trap Quest is split up into smaller files (referred to in Inform as Extensions).
 * Collectibles - Items that you can find and pick up but that have no immediate use.
 * Consumables - Items that you can find and pick up and can be activated in some way, usually making the item disappear afterwards.
 * Every Turn - Anything that gets calculated or executed every single turn goes here.  Essentially this is the main game engine.
-* Graham Nelson - This is the basic game universe code that the game comes with.  This shouldn't be removed.
+* Graham Nelson - This is the basic game universe code that the platform comes with.  This shouldn't be removed.
 * Miscellaneous Backend - Anything that doesn't fit into 'Every Turn' which isn't about outputting information to the User Interface.
 * Miscellaneous Frontend - Anything that is mainly about printing stuff to the screen.
 * Objects - Anything in the game universe that doesn't fit into any of the main other groups (the main other groups are Body Parts, Clothing, Collectibles, Consumables, Furniture, Monsters, Traps)
