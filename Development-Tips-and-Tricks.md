@@ -8,7 +8,7 @@ Trap Quest is split up into smaller files (referred to in Inform as Extensions).
 * Every Turn - Anything that gets calculated or executed every single turn goes here.  Essentially this is the main game engine.
 * Graham Nelson - This is the basic game universe code that the platform comes with.  This shouldn't be removed.
 * Miscellaneous Backend - Anything that doesn't fit into 'Every Turn' which isn't about outputting information to the User Interface.
-* Miscellaneous Frontend - Anything that is mainly about printing stuff to the screen.
+* Miscellaneous Frontend - Anything that is mainly about accepting user input or printing stuff to the screen.
 * Objects - Anything in the game universe that doesn't fit into any of the main other groups (the main other groups are Body Parts, Clothing, Collectibles, Consumables, Furniture, Monsters, Traps)
 * Third Party Extensions - The game uses lots of third party extensions written by others and publicly available online.  These have been consolidated into one category in order to not fill up this menu with random coders' names.
 
