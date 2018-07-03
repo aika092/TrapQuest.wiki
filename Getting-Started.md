@@ -84,7 +84,7 @@ Here are some other things you might see instead and the issues that usually cau
 * Compiler finishes within 1 or 2 minutes with a compile error
     * Very unusual, this probably means that the current 'master' branch version has a bug in it that prevents compilation.  This happens when someone makes what they think is a 'quick fix' without testing it before making a pull request and it doesn't get caught by Aika before the pull request is merged.  Poke Aika and let them know. 
 * Internal interpreter dies while loading the Dungeon region
-    * The came already compiled successfully so you're in the wrong section.  You should have read the 'development tips and tricks' page before testing, where this problem is explained.
+    * The game already compiled successfully so you're in the wrong section.  You should have read the 'development tips and tricks' page before testing, where this problem is explained.
 
 ## Syncing your Fork
 
