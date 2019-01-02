@@ -16,6 +16,8 @@ Often you'll want to search the entire codebase for something, for example a fun
 
 You can use the 'Index' tab to some usefulness, it essentially tries to create a nice library of everything in the game.  My most used tab is the 'Kinds' tab which at the top has a tree of all the objects in the game and what they inherit from.  I find this really useful when I need to debug something that isn't working, it's often because I've not defined an object's kind correctly or forgot to tell the game that any of that kind of object actually exist in the game universe.
 
+**To add a brand new extension into the game**, you'll need to add an "Include" line somewhere in the code. To see where is best to list it, and the extra phrasing of the line, search the code for the name of an existing similar extension and find the line that says something like (for example) `Include Buttslut Tattoo by Tattoos.`
+
 # Switching between Trap Quest and Diaper Quest
 
 In `Miscellaneous Frontend > No Graphics`, the top function looks like this:
