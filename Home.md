@@ -9,13 +9,15 @@ With this repository, you will be able to:
 * Read pretty much all of the code, so if you so choose you could:
     * help update the wiki accurately
     * help hunt down bugs or try to identify engine inefficiencies
-* Compile the both Trap Quest and Diaper Quest on your PC for testing in the Inform 7 IDE
 * Create your own branch / fork of the code to:
-    * mess around and learn I7
+    * mess around
     * fix typos and bugs
     * improve the engine
-    * tweak and test balance changes
-    * create, test and perfect your own content and submit it to Aika to try and get it in the game
+
+Due to temporary technical issues, you **cannot**:
+
+* Compile the both Trap Quest and Diaper Quest on your PC for testing in the Inform 7 IDE
+* Create, test and perfect your own content and submit it to Aika to try and get it in the game
 * Use `undo` and `debug` in the compiled version of the game
 
 You will **not** be able to:
@@ -26,4 +28,4 @@ You will **not** be able to:
 
 Unless I have explicitly granted permission to you to do so, you do **not** have the right to use this source code to publish mods of the game.
 
-So, still interested? If you have not yet installed the development environment, please go to [Getting Started](https://github.com/aika092/TrapQuest/wiki/Getting-Started).
+The [Getting Started](https://github.com/aika092/TrapQuest/wiki/Getting-Started) page is out-of-date and no longer works.
