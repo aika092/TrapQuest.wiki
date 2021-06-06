@@ -16,7 +16,7 @@ With this repository, you will be able to:
 
 Due to temporary technical issues, you **cannot**:
 
-* Compile the both Trap Quest and Diaper Quest on your PC for testing in the Inform 7 IDE
+* Compile Trap Quest on your PC for testing in the Inform 7 IDE
 * Create, test and perfect your own content and submit it to Aika to try and get it in the game
 * Use `undo` and `debug` in the compiled version of the game
 
